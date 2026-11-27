@@ -6,4 +6,4 @@ class Solution(object):
         #     arr.append(x)
         # return sorted(arr)
 
-        return sorted(x*x for x in nums)
+        return sorted([x*x for x in nums])
