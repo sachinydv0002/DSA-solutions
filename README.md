@@ -59,6 +59,7 @@ https://www.geeksforgeeks.org/profile/sachinydv0002?tab=activity
 | [0387-first-unique-character-in-a-string](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0409-longest-palindrome) |
+| [0504-base-7](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0504-base-7) |
 | [0551-student-attendance-record-i](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0844-backspace-string-compare) |
 | [1002-find-common-characters](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/1002-find-common-characters) |
@@ -138,6 +139,7 @@ https://www.geeksforgeeks.org/profile/sachinydv0002?tab=activity
 | [0342-power-of-four](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0342-power-of-four) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0486-predict-the-winner](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0486-predict-the-winner) |
+| [0504-base-7](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0509-fibonacci-number) |
 | [0598-range-addition-ii](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0598-range-addition-ii) |
 | [0836-rectangle-overlap](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0836-rectangle-overlap) |
