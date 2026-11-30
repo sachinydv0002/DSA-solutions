@@ -1,12 +1,13 @@
 class Solution(object):
     def passwordStrength(self, password):
-        seen = ""
-        for i in password:
-            if i in seen:
-                continue
-            else:
-                seen += i
+        # seen = ""
+        # for i in password:
+        #     if i in seen:
+        #         continue
+        #     else:
+        #         seen += i
         
+        seen = set(password)
         res = 0
         for x in seen:
             if x in "abcdefghijklmnopqrstuvwxyz":
