@@ -73,6 +73,7 @@ https://www.geeksforgeeks.org/profile/sachinydv0002?tab=activity
 | [3280-convert-date-to-binary](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sachinyaduvanshi0002/leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3941-password-strength](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3941-password-strength) |
 ## Sorting
 |  |
 | ------- |
@@ -196,6 +197,7 @@ https://www.geeksforgeeks.org/profile/sachinydv0002?tab=activity
 | [3483-unique-3-digit-even-numbers](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3731-find-missing-elements) |
+| [3941-password-strength](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/3941-password-strength) |
 ## Dynamic Programming
 |  |
 | ------- |
