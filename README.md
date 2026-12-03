@@ -60,6 +60,7 @@ https://www.geeksforgeeks.org/profile/sachinydv0002?tab=activity
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0409-longest-palindrome) |
 | [0504-base-7](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0504-base-7) |
+| [0520-detect-capital](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0520-detect-capital) |
 | [0551-student-attendance-record-i](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/0844-backspace-string-compare) |
 | [1002-find-common-characters](https://github.com/sachinyaduvanshi0002/DSA-solutions/tree/master/1002-find-common-characters) |
